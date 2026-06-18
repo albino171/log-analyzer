@@ -1,0 +1,6 @@
+INFO Sistema iniciado
+INFO Usuário conectado
+WARNING Espaço em disco baixo
+ERROR Falha no banco de dados
+INFO Finalizado
+ERROR Timeout
